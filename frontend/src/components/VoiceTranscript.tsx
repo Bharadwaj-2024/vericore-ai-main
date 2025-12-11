@@ -27,7 +27,7 @@ export function VoiceTranscript({ voiceSummary, voiceTranscript }: VoiceTranscri
             </div>
             <div>
               <p className="text-xs text-gray-500 font-medium">User</p>
-              <p className="text-sm text-gray-700">Is this AI answer safe to use?</p>
+              <p className="text-sm text-gray-700">{voiceTranscript || "Is this AI answer safe to use?"}</p>
             </div>
           </div>
 
